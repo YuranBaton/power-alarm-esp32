@@ -15,5 +15,5 @@ Aspiring Embedded Developer | Learning C++ and ESP32 | Building IoT projects and
 ![ESP32 wiring](docs/wiring.jpg)
 
 ## Serial Monitor
-
+![huinya ebat](docs/dd.jpg)
 ![Power Alarm working](docs/serial-monitor.jpg)

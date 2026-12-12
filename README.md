@@ -4,16 +4,16 @@ Aspiring Embedded Developer | Learning C++ and ESP32 | Building IoT projects and
 
 # Power Alarm ESP32
 
-Пристрій для попередження про планові відключення електроенергії.
-хуй
+Device for warning about scheduled power outages.
+
 ## Hardware
 
 ![ESP32 device](docs/ESP32_FirstPhoto.JPG)
 
 ## Wiring
 
-![ESP32 wiring](docs/wiring.jpg)
+![ESP32 wiring]()
 
 ## Serial Monitor
-![huinya ebat](docs/dd.jpg)
-![Power Alarm working](docs/serial-monitor.jpg)
+
+![Power Alarm working]()

@@ -8,7 +8,7 @@ Aspiring Embedded Developer | Learning C++ and ESP32 | Building IoT projects and
 
 ## Hardware
 
-![ESP32 device](Documents\PlatformIO\docs\ESP32_FirstPhoto.jpg)
+![ESP32 device](C:\Users\Юрій\Documents\PlatformIO\docs/ESP32_FirstPhoto.jpg)
 
 ## Wiring
 

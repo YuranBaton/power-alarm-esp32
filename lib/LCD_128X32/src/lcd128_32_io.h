@@ -31,7 +31,7 @@
 #define FR           0x9d
 #define RMW          0xe0
 #define END          0xee
-#define addr         0x3f
+#define LCD_I2C_ADDR 0x3f
 
 //int _cursor[2] = {0, 0};
 

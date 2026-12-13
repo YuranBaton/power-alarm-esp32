@@ -17,7 +17,7 @@ lcd::lcd(int _sda, int _scl)
 
 void lcd::WriteByte_command(int cmd) {  //Write a command to LCD.
   I2CStart();
-  I2CWrite(addr << 1);
+  I2CWrite(LCD_I2C_ADDR << 1);
   IIC_ACK();
   I2CWrite(0x00); // Co=0,A0=0. data= Co-A0-0-0-0-0-0-0.
   IIC_ACK();
@@ -28,7 +28,7 @@ void lcd::WriteByte_command(int cmd) {  //Write a command to LCD.
 
 void lcd::WriteByte_dat(int dat) {
   I2CStart();
-  I2CWrite(addr << 1);
+  I2CWrite(LCD_I2C_ADDR << 1);
   IIC_ACK();
   I2CWrite(0x40); // Co=0,A0=1. data= Co-A0-0-0-0-0-0-0.
   IIC_ACK();
@@ -40,7 +40,7 @@ void lcd::WriteByte_dat(int dat) {
 
 void lcd::WriteByte_dat(const int *dat) {
   I2CStart();
-  I2CWrite(addr << 1);
+  I2CWrite(LCD_I2C_ADDR << 1);
   IIC_ACK();
   I2CWrite(0x40); // Co=0,A0=1. data= Co-A0-0-0-0-0-0-0.
   IIC_ACK();
